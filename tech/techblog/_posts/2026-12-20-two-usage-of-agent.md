@@ -21,6 +21,8 @@ render_with_liquid: false
 
 这两种 Agent 的主要区别就是，**是否直接和用户一起进行工作**。
 
+显而易见的，使用 Chatbot 类 Agent 的一个好处是，测试和开发可以在同一时间段进行。用户在自己的设备上维护的是项目一个可以运行的版本，而非一个 Work In Progress（WIP）版本。
+
 # Coding Agent 中的问题
 
 如果你是一个默认启用 git 的 signoff 配置，即设置了`commit.gpgsign=true`，并且恰好为你的 GnuPG 密钥设置了密码的工程师，那你很可能知道我在说什么。
